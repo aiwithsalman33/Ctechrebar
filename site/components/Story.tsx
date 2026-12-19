@@ -145,7 +145,7 @@ export default function Story() {
             Rebar shop drawings and bar bending schedules for the Gulf’s largest structures, since 2006.
           </p>
           <div className="hero-actions">
-            <Link className="btn" href="/send-drawings">Send us your drawings</Link>
+            <Link className="btn" href="/get-a-quote">Get a quote</Link>
             <Link className="link" href="/projects">See the projects</Link>
           </div>
         </div>

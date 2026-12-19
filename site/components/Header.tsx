@@ -84,7 +84,7 @@ export default function Header() {
         ))}
       </nav>
       <div className="header-end">
-        <Link href="/send-drawings" className="nav-cta">Send drawings</Link>
+        <Link href="/get-a-quote" className="nav-cta">Get a quote</Link>
         <button ref={toggle} className="menu-btn" aria-expanded={open} aria-controls="menu" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpenAt(open ? null : path)}>
           <svg viewBox="0 0 32 32" aria-hidden="true">
             <path d="M3 11H29" />
@@ -93,7 +93,7 @@ export default function Header() {
         </button>
       </div>
       <nav id="menu" className="menu" aria-label="Menu" inert={!open}>
-        {[["/", "Home"] as const, ...LINKS, ["/send-drawings", "Send drawings"] as const, ["/contact", "Contact"] as const].map(([href, label]) => (
+        {[["/", "Home"] as const, ...LINKS, ["/get-a-quote", "Get a quote"] as const, ["/contact", "Contact"] as const].map(([href, label]) => (
           <Link key={href} href={href} onClick={() => setOpenAt(null)} aria-current={(href === "/" ? path === "/" : here(href)) ? "page" : undefined}>
             {label}
           </Link>

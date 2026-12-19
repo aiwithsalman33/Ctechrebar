@@ -33,7 +33,7 @@ export default function Footer() {
           <ul>
             <li><Link href="/how-we-work">How we work</Link></li>
             <li><Link href="/dorme">DORME software</Link></li>
-            <li><Link href="/send-drawings">Send drawings</Link></li>
+            <li><Link href="/get-a-quote">Get a quote</Link></li>
             <li><Link href="/contact">Contact</Link></li>
           </ul>
         </div>

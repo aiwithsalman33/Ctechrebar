@@ -4,7 +4,7 @@ import Story from "@/components/Story";
 import DrawingToSchedule from "@/components/DrawingToSchedule";
 import ProjectCard from "@/components/ProjectCard";
 import Photo from "@/components/Photo";
-import SendBand from "@/components/SendBand";
+import QuoteBand from "@/components/QuoteBand";
 import { projectBySlug, raft } from "@/lib/projects";
 import { services } from "@/lib/services";
 
@@ -59,7 +59,7 @@ export default function Home() {
           <p><Link className="btn btn-ink" href="/dorme">Try the DORME demo</Link></p>
         </div>
       </section>
-      <SendBand />
+      <QuoteBand />
     </Page>
   );
 }

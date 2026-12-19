@@ -31,7 +31,7 @@ export default function EnquiryForm() {
     }
     setSent(wa ? "WhatsApp" : "email");
     if (wa) window.open(`${contact.whatsapp.href}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-    else window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(`Rebar detailing enquiry: ${v.project}`)}&body=${encodeURIComponent(`${text}\n\nPlease attach your structural drawings to this email.\n`)}`;
+    else window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(`Quote request: ${v.project}`)}&body=${encodeURIComponent(`${text}\n\nPlease attach your structural drawings to this email.\n`)}`;
   };
 
   const err: Partial<Record<Field, string>> = { project: "Enter a project name, even a working title.", name: "Enter your name.", reply: "Enter an email address or phone number so we can reply." };

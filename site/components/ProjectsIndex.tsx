@@ -1,63 +1,63 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Image from "next/image";
 import ProjectCard from "./ProjectCard";
-import { byTonnes, kinds, projects, size, type KindId } from "@/lib/projects";
+import { alsoWorkedOn, kinds, lookingBack, projects, recent, type KindId } from "@/lib/projects";
 
 const used = (Object.keys(kinds) as KindId[]).filter((k) => projects.some((p) => p.kind === k));
-const MAX = byTonnes[0].tonnes!;
 
 export default function ProjectsIndex() {
   const [kind, setKind] = useState<KindId | "all">("all");
-  const [view, setView] = useState<"photos" | "scale">("photos");
-  const list = projects.filter((p) => kind === "all" || p.kind === kind);
-  const scale = [...list].sort((a, b) => (b.tonnes ?? 0) - (a.tonnes ?? 0));
+  const all = kind === "all";
+  const now = recent.filter((r) => all || r.kind === kind);
+  const past = lookingBack.filter((p) => all || p.kind === kind);
   return (
     <>
-      <div className="p-tools">
-        <fieldset className="chips">
-          <legend className="sr">Type of structure</legend>
-          {(["all", ...used] as const).map((k) => (
-            <label key={k}>
-              <input type="radio" name="kind" checked={kind === k} onChange={() => setKind(k)} />
-              <span>{k === "all" ? "All" : kinds[k].plural}</span>
-            </label>
-          ))}
-        </fieldset>
-        <fieldset className="switch">
-          <legend className="sr">View</legend>
-          {([["photos", "Photos"], ["scale", "By tonnage"]] as const).map(([v, l]) => (
-            <label key={v}>
-              <input type="radio" name="view" checked={view === v} onChange={() => setView(v)} />
-              <span>{l}</span>
-            </label>
-          ))}
-        </fieldset>
-      </div>
-      {view === "photos" ? (
-        <div className={kind === "all" ? "p-wall" : "p-wall is-filtered"}>
-          {list.map((p, i) => (
-            <ProjectCard key={p.slug} p={p} eager={i < 2} sizes="(max-width: 800px) 92vw, 46vw" />
+      <fieldset className="chips p-tools">
+        <legend className="sr">Type of structure</legend>
+        {(["all", ...used] as const).map((k) => (
+          <label key={k}>
+            <input type="radio" name="kind" checked={kind === k} onChange={() => setKind(k)} />
+            <span>{k === "all" ? "All" : kinds[k].plural}</span>
+          </label>
+        ))}
+      </fieldset>
+
+      {now.length > 0 && (
+        <section className="p-group" aria-labelledby="recent-h">
+          <div className="p-head">
+            <h2 id="recent-h">Recent projects</h2>
+            <p>Tens of high-rise towers and villas</p>
+          </div>
+          <div className={all ? "trio" : "trio is-filtered"}>
+            {now.map((r) => (
+              <Image key={r.src} src={`/photos/${r.src}.jpg`} alt={r.alt} width={r.img[0]} height={r.img[1]} sizes="(max-width: 800px) 92vw, 40vw" loading="eager" />
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="p-group" aria-labelledby="past-h">
+        <div className="p-head">
+          <h2 id="past-h">Looking back over the past 20 years</h2>
+        </div>
+        <div className={all ? "p-wall" : "p-wall is-filtered"}>
+          {past.map((p) => (
+            <ProjectCard key={p.slug} p={p} sizes="(max-width: 800px) 92vw, 46vw" />
           ))}
         </div>
-      ) : (
-        <ul className="project-list">
-          {scale.map((p) => (
-            <li key={p.slug}>
-              <Link href={`/projects/${p.slug}`}>
-                <span className="p-name"><strong>{p.name}</strong><span>{p.years ? `${p.place}, ${p.years}` : p.place}</span></span>
-                <span className="p-bar">{p.tonnes ? <i style={{ width: `${(p.tonnes / MAX) * 100}%` }} /> : null}</span>
-                <span className="p-num">
-                  {p.tonnes && <b>{p.tonnes.toLocaleString("en-GB")} tonnes</b>}
-                  {p.drawings && <span>{p.drawings} drawings</span>}
-                  {!size(p) && <span>Figures not listed</span>}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      )}
+        {all && (
+          <div className="also">
+            <h3>We have also worked on</h3>
+            <ul>
+              {alsoWorkedOn.map((a) => (
+                <li key={a.name}><strong>{a.name}</strong><span>{a.when}. {a.what}</span></li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </section>
     </>
   );
 }

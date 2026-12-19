@@ -3,11 +3,15 @@
 Based on all 4 files in the client's Drive folder, the company's old website, a teardown of the competitor, and 9 reference sites (the 7 most useful are listed).
 Items marked **[CONFIRM]** need a yes from the client before they go live.
 
-**Build status:** the full multi-page site is in `site/` (26 pages): home, projects and 14 case studies, services and 4 service pages, DORME, how we work, company, send drawings, contact. It uses 18 of the client's own pictures, enlarged 4x on our own machine. Still open: a form that uploads files, a delivery map, a content editor, testing on real phones, and going live.
+**Build status:** the full multi-page site is in `site/` (27 pages): home, projects and 15 case studies, services and 4 service pages, DORME, how we work, company, get a quote, contact. It uses 19 of the client's own pictures, 18 of them enlarged 4x on our own machine. Still open: a form that uploads files, a delivery map, a content editor, testing on real phones, and going live.
 
 **Client to confirm before launch:** 3D modelling is still offered (it comes from their 2009 site); what each of the four checks covers; the FAQ answers; permission to publish the project pictures and names.
 
 **Client answers, 15 Dec 2026:** show whatever can be shown; the listed numbers are correct; we may rework the logo; no DORME screenshots, sample drawings, extra photos or video exist, so we create our own visuals and label them as illustrations.
+
+**Client changes, 19 Dec 2026 (done):** "Send drawings" is now "Get a quote" everywhere. Headline figures are 20+ years in service, 200,000+ sheets detailed, 2 million+ tonnes of BBS produced. The projects page has no photo/tonnage switch, and shows "Recent projects" (towers and villas), then "Looking back over the past 20 years" with years on every project.
+
+**Client's updated project list, 19 Dec 2026 (done):** Dubai International Airport added with its photo and page (2008). Years added: Al Wakrah 2014–2016, Doha Metro 2014–2016, The Dubai Mall 2006. Jumeirah Gate Towers and West Kowloon are missing from the updated list but confirmed to stay on the site. Still to ask: the years CTech worked on West Kowloon; until then it shows the public opening year (2018).
 
 ---
 
@@ -45,7 +49,7 @@ Items marked **[CONFIRM]** need a yes from the client before they go live.
 
 Also listed: Dubai Mall, Dubai International Airport, Abu Dhabi Airport Midfield Terminal, Al Mafraq Hospital, Doha Metro (Al Sadd), and West Kowloon Terminus in Hong Kong.
 
-**Headline number:** the seven projects with a stated tonnage add up to **234,000 tonnes of rebar**, using 40,000 for SeaWorld. Seven projects with a stated count add up to **17,000+ drawings**. The competitor has nothing close to this.
+**Headline number (replaced by the client's own totals on 19 Dec 2026, see top):** the seven projects with a stated tonnage add up to **234,000 tonnes of rebar**, using 40,000 for SeaWorld. Seven projects with a stated count add up to **17,000+ drawings**. The competitor has nothing close to this.
 
 ### What the Drive folder gives us to work with
 
@@ -139,7 +143,7 @@ Everyone knows these buildings by their skin. CTech drew what holds them up, and
 **Draft hero copy**
 > # The steel inside the skyline.
 > Rebar shop drawings and bar bending schedules for the Gulf's largest structures. Since 2006.
-> **[Send us your drawings]** **[See the projects]**
+> **[Get a quote]** **[See the projects]**
 
 **Drop the old tagline** "Highest quality BBS for lowest price". It makes a company with this portfolio look cheap. Lead with savings instead: less steel wasted, fewer site queries.
 
@@ -172,7 +176,7 @@ Home
 │   └── 3D Modelling and As-Built Drawings   [CONFIRM still offered]
 ├── DORME         (the software gets its own page)
 ├── Company       (founder story, team, how we check, offices)
-└── Send Drawings (button on every page, plus WhatsApp)
+└── Get a Quote   (button on every page, plus WhatsApp)
 ```
 
 ---
@@ -182,7 +186,7 @@ Home
 | # | Section | What the visitor sees | Motion |
 |---|---|---|---|
 | 1 | Hero | A single lit bar bends into the CTech mark behind the headline | M1, M2, M3 |
-| 2 | Proof strip | 234,000 tonnes. 17,000+ drawings. Since 2006 | M4 |
+| 2 | Proof strip | 20+ years. 200,000+ sheets. 2 million+ tonnes of BBS | M4 |
 | 3 | **Steel inside the skyline** | A tower's skin dissolves to show the cage inside. Scrolling moves through four project types: tower, mall, bridge, icon | M5 |
 | 4 | What we deliver | Bars lift off a shop drawing and file themselves into a schedule | M6 |
 | 5 | Less waste | Bars are cut from stock lengths two ways, and the offcuts pile up or shrink | M7 |
@@ -191,7 +195,7 @@ Home
 | 8 | DORME | The software introduced as a product, dark section | M10 |
 | 9 | Where we have built | Map: UAE, Qatar, Kuwait, UK, Hong Kong | M11 |
 | 10 | Founder | Ajith Kumar's portrait and a short quote **[CONFIRM]** | M3 |
-| 11 | Send drawings | Upload prompt, WhatsApp, oversized rebar wordmark | M12 |
+| 11 | Get a quote | Upload prompt, WhatsApp, oversized rebar wordmark | M12 |
 
 ### Other pages
 
@@ -199,7 +203,7 @@ Home
 - **DORME:** what it checks, how it speeds up BBS, sample output, request a demo.
 - **Services:** what you receive, file formats, codes followed, sample sheet to zoom into, FAQ.
 - **Company:** founder story, timeline from 2006, the checking system, UAE and India offices.
-- **Send Drawings:** project type, deadline, file upload, contact details. Confidentiality note beside the upload box.
+- **Get a Quote:** project type, deadline, file upload, contact details. Confidentiality note beside the upload box.
 
 ---
 

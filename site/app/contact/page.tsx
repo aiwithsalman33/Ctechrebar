@@ -23,7 +23,7 @@ export default function Contact() {
             <dd className="small">C Tech Rebar Solutions FZE<br />{contact.address}<br /><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contact.address)}`} target="_blank" rel="noreferrer">Open in Google Maps</a></dd>
           </div>
         </dl>
-        <p className="lede">Have drawings ready? <Link href="/send-drawings">Start an enquiry</Link> and we will quote from them.</p>
+        <p className="lede">Have drawings ready? <Link href="/get-a-quote">Get a quote</Link> and we will price from them.</p>
       </section>
     </Page>
   );

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Page from "@/components/Page";
 import DormeDemo from "@/components/DormeDemo";
-import SendBand from "@/components/SendBand";
+import QuoteBand from "@/components/QuoteBand";
 
 export const metadata: Metadata = {
   title: "DORME, our rebar detailing software",
@@ -42,7 +42,7 @@ export default function Dorme() {
           <p><Link className="link" href="/how-we-work">See the checks that follow</Link></p>
         </div>
       </section>
-      <SendBand />
+      <QuoteBand />
     </Page>
   );
 }

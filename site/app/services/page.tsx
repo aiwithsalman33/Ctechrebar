@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Page from "@/components/Page";
 import Photo from "@/components/Photo";
-import SendBand from "@/components/SendBand";
+import QuoteBand from "@/components/QuoteBand";
 import { kinds, projects, recent, type KindId } from "@/lib/projects";
 import { services } from "@/lib/services";
 
@@ -58,7 +58,7 @@ export default function Services() {
           })}
         </div>
       </section>
-      <SendBand />
+      <QuoteBand />
     </Page>
   );
 }

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Page from "@/components/Page";
 import Photo from "@/components/Photo";
-import SendBand from "@/components/SendBand";
+import QuoteBand from "@/components/QuoteBand";
 import { projectBySlug, projects, recent } from "@/lib/projects";
 
 export const metadata: Metadata = {
@@ -12,9 +12,11 @@ export const metadata: Metadata = {
 };
 
 const TIMELINE: { year: string; text: string; slug?: string }[] = [
-  { year: "2006", text: "The firm starts in India, specialising in one thing: reinforcement detailing." },
+  { year: "2006", text: "The firm starts in India, specialising in one thing: reinforcement detailing. The Dubai Mall is on our list that same year.", slug: "the-dubai-mall" },
+  { year: "2008", text: "Dubai International Airport, where we detail for Laing O’Rourke and Al Naboodah.", slug: "dubai-international-airport" },
   { year: "2011", text: "Work begins on Al Mafraq Hospital in Abu Dhabi and North Gate Mall in Qatar.", slug: "al-mafraq-hospital" },
   { year: "2013", text: "We join the Midfield Terminal at Abu Dhabi International Airport.", slug: "abu-dhabi-airport-midfield-terminal" },
+  { year: "2014", text: "Al Wakrah Bypass Road in Qatar, still our largest job: 80,000 tonnes and more than 5,000 sheets. Doha Metro starts alongside it.", slug: "al-wakrah-bypass-road" },
   { year: "2016", text: "Sabah Al-Salem University City takes us to Kuwait, with 21,000 tonnes to detail.", slug: "sabah-al-salem-university-city" },
   { year: "2017", text: "One Za’abeel, the Museum of the Future, the mall at Dubai Hills and Jumeirah Gate Towers all start in the same year.", slug: "one-zaabeel" },
   { year: "2019", text: "SeaWorld Abu Dhabi: 40,000 tonnes over two years.", slug: "seaworld-abu-dhabi" },
@@ -81,7 +83,7 @@ export default function Company() {
           <div><dt>Hong Kong</dt><dd>West Kowloon Terminus, Station North</dd></div>
         </dl>
       </section>
-      <SendBand />
+      <QuoteBand />
     </Page>
   );
 }

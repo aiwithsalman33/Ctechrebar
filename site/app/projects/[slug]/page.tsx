@@ -5,7 +5,7 @@ import Link from "next/link";
 import Page from "@/components/Page";
 import Photo from "@/components/Photo";
 import ProjectCard from "@/components/ProjectCard";
-import SendBand from "@/components/SendBand";
+import QuoteBand from "@/components/QuoteBand";
 import { byTonnes, kinds, projectBySlug, projects, raft } from "@/lib/projects";
 
 export const dynamicParams = false;
@@ -30,7 +30,7 @@ export default async function Project({ params }: Props) {
   const kind = kinds[p.kind];
   const i = projects.indexOf(p);
   const next = [1, 2].map((k) => projects[(i + k) % projects.length]);
-  const facts: [string, string][] = [["Location", p.place], ["Structure", kind.label], ...(p.years ? [["Years", p.years] as [string, string]] : []), ...p.team];
+  const facts: [string, string][] = [["Location", p.place], ["Structure", kind.label], [p.years.length > 4 ? "Years" : "Year", p.years], ...p.team];
   return (
     <Page>
       <section className={`case${p.img[0] / p.img[1] > 1.3 ? " is-wide" : ""}`} data-head="city">
@@ -88,7 +88,7 @@ export default async function Project({ params }: Props) {
         <div className="pair">{next.map((q) => <ProjectCard key={q.slug} p={q} sizes="(max-width: 800px) 92vw, 46vw" />)}</div>
         <p className="after"><Link className="btn btn-ink" href="/projects">See all projects</Link></p>
       </section>
-      <SendBand />
+      <QuoteBand />
     </Page>
   );
 }

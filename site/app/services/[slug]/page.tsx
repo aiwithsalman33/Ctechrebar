@@ -7,7 +7,7 @@ import DrawingToSchedule from "@/components/DrawingToSchedule";
 import JointViewer from "@/components/JointViewer";
 import Sheet from "@/components/Sheet";
 import ProjectCard from "@/components/ProjectCard";
-import SendBand from "@/components/SendBand";
+import QuoteBand from "@/components/QuoteBand";
 import { projectBySlug } from "@/lib/projects";
 import { serviceBySlug, services } from "@/lib/services";
 
@@ -65,7 +65,7 @@ export default async function ServicePage({ params }: Props) {
         </div>
         <p className="next-line">Next service: <Link href={`/services/${next.slug}`}>{next.name}</Link></p>
       </section>
-      <SendBand />
+      <QuoteBand />
     </Page>
   );
 }

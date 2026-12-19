@@ -10,9 +10,14 @@ export default function ProjectCard({ p, sizes, className = "", eager }: { p: Pr
         <Photo src={p.slug} alt={p.alt} size={p.img} sizes={sizes} focus={p.focus} eager={eager} />
       </ViewTransition>
       <span className="p-card-text">
-        <strong>{p.name}</strong>
-        <span>{p.place}</span>
-        {size(p) && <span className="p-card-size">{size(p)}</span>}
+        <span className="p-card-row">
+          <strong>{p.name}</strong>
+          <span className="p-card-when">{p.years}</span>
+        </span>
+        <span className="p-card-row">
+          <span>{p.place}</span>
+          {size(p) && <span className="p-card-size">{size(p)}</span>}
+        </span>
       </span>
     </Link>
   );

@@ -5,10 +5,11 @@ export const contact = {
   address: "Compass Building, Al Shohada Road, Al Hamra Industrial Zone, Ras Al Khaimah, UAE",
 };
 
+/** Company totals, given by the client on 19 Dec 2026 */
 export const stats = [
-  { value: "234,000", unit: "tonnes of rebar detailed across seven of our projects" },
-  { value: "17,000+", unit: "shop drawings issued across seven of our projects" },
-  { value: "2006", unit: "the year we started" },
+  { value: "20+", unit: "years in service" },
+  { value: "200,000+", unit: "sheets detailed" },
+  { value: "2 million+", unit: "tonnes of BBS produced" },
 ];
 
 export const scenes = [

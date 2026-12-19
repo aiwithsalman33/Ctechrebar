@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Page from "@/components/Page";
 import FourChecks from "@/components/FourChecks";
 import Photo from "@/components/Photo";
-import SendBand from "@/components/SendBand";
+import QuoteBand from "@/components/QuoteBand";
 import { raft } from "@/lib/projects";
 
 export const metadata: Metadata = {
@@ -51,7 +51,7 @@ export default function How() {
           <p>We tell you promptly. If the approved drawings disagree with each other, or a required lap would waste an unusual amount of steel, you hear about it. Where we can, we suggest an alternative for your engineer to review.</p>
         </div>
       </section>
-      <SendBand />
+      <QuoteBand />
     </Page>
   );
 }

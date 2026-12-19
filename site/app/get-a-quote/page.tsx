@@ -4,16 +4,16 @@ import EnquiryForm from "@/components/EnquiryForm";
 import { faqs } from "@/lib/services";
 
 export const metadata: Metadata = {
-  title: "Send drawings",
+  title: "Get a quote",
   description: "Request a quote for rebar shop drawings and bar bending schedules. Tell us the project, tonnage and dates, and attach your structural drawings.",
-  alternates: { canonical: "/send-drawings" },
+  alternates: { canonical: "/get-a-quote" },
 };
 
-export default function Send() {
+export default function Quote() {
   return (
     <Page>
       <section className="sec first" data-head="city">
-        <h1>Send us your drawings.</h1>
+        <h1>Get a quote.</h1>
         <p className="lede">Tell us what you are building and when the steel is due. Fill in what you know and leave the rest.</p>
         <EnquiryForm />
       </section>

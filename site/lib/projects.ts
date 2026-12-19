@@ -102,7 +102,8 @@ export type Project = {
   kind: KindId;
   tonnes?: number;
   drawings?: string;
-  years?: string;
+  /** Years CTech worked on it, from the client's list */
+  years: string;
   /** Width and height of the picture in /public/photos */
   img: [number, number];
   /** Where to keep the picture centred when it is cropped */
@@ -126,7 +127,7 @@ export const projects: Project[] = [
   },
   {
     slug: "al-wakrah-bypass-road", name: "Al Wakrah Bypass Road", place: "Qatar", country: "Qatar", kind: "road",
-    tonnes: 80000, drawings: "5,000+", img: [1036, 984],
+    tonnes: 80000, drawings: "5,000+", years: "2014–2016", img: [1036, 984],
     alt: "Aerial view of a looping multi-level road interchange on the Al Wakrah Bypass",
     line: "Around 20 bridges, with underpasses and tunnels between them.",
     about: "The bypass carries traffic around Al Wakrah, south of Doha. The route crosses itself and other roads again and again, so a large part of it is structure: around 20 bridges, plus many underpasses and tunnels.",
@@ -198,7 +199,7 @@ export const projects: Project[] = [
   },
   {
     slug: "doha-metro-al-sadd", name: "Doha Metro, Al Sadd", place: "Doha, Qatar", country: "Qatar", kind: "rail",
-    img: [1036, 988],
+    years: "2014–2016", img: [1036, 988],
     alt: "Illustration of a Doha Metro train leaving a tunnel",
     line: "An underground station on the Gold Line.",
     about: "Al Sadd is an underground station on the Gold Line of the Doha Metro, part of contract M006.",
@@ -233,8 +234,17 @@ export const projects: Project[] = [
     team: [["Main contractor", "Al Habtoor Leighton and Murray & Roberts joint venture"]],
   },
   {
+    slug: "dubai-international-airport", name: "Dubai International Airport", place: "Dubai", country: "UAE", kind: "airport",
+    years: "2008", img: [1934, 1060], focus: "45% 50%",
+    alt: "Dubai International Airport under construction: a curved steel roof beside open concrete floors, with workers and a tower crane",
+    line: "The expansion that added Terminal 3 and Concourse 2.",
+    about: "The expansion added Terminal 3 and Concourse 2, both built for Emirates, and a large cargo terminal. It was planned to take the airport from 22 million passengers a year to close to 60 million.",
+    scope: "We provided reinforcement detailing for Laing O’Rourke and Al Naboodah.",
+    team: [["Client", "Laing O’Rourke and Al Naboodah"]],
+  },
+  {
     slug: "the-dubai-mall", name: "The Dubai Mall", place: "Dubai", country: "UAE", kind: "mall",
-    img: [696, 792],
+    years: "2006", img: [696, 792],
     alt: "Render of The Dubai Mall waterfront at dusk with palms and fountains",
     line: "One of the largest shopping centres in the world.",
     about: "When we worked on The Dubai Mall, Burj Khalifa next door was still called Burj Dubai. The scheme was planned at around nine million square feet, including a five million square foot mall.",
@@ -243,24 +253,27 @@ export const projects: Project[] = [
   },
 ];
 
+const lastYear = (p: Project) => Number(p.years.slice(-4));
+/** Newest first, so the projects page walks back through the years */
+export const lookingBack = [...projects].sort((a, b) => lastYear(b) - lastYear(a));
+
 export const projectBySlug = (slug: string) => projects.find((p) => p.slug === slug);
 export const byTonnes = [...projects].filter((p) => p.tonnes).sort((a, b) => b.tonnes! - a.tonnes!);
 
 /** Listed by the client, without a picture we can publish */
 export const alsoWorkedOn = [
-  { name: "West Kowloon Terminus, Hong Kong", what: "Station North, contract 810A. Design by AECOM." },
-  { name: "Dubai International Airport", what: "Terminal 3 and Concourse 2, for Laing O’Rourke and Al Naboodah." },
+  { name: "West Kowloon Terminus, Hong Kong", when: "Opened 2018", what: "Station North, contract 810A. Design by AECOM." },
 ];
 
-export const recent = [
-  { src: "recent-three-towers", img: [1100, 1760] as [number, number], alt: "Render of three stepped residential towers with rounded corners" },
-  { src: "recent-curved-tower", img: [2000, 1537] as [number, number], alt: "Render of a curved residential tower with planted terraces" },
-  { src: "recent-villas", img: [1808, 1376] as [number, number], alt: "Aerial render of villas set around a lagoon" },
+export const recent: { src: string; kind?: KindId; img: [number, number]; alt: string }[] = [
+  { src: "recent-three-towers", kind: "tower", img: [1100, 1760], alt: "Render of three stepped residential towers with rounded corners" },
+  { src: "recent-curved-tower", kind: "tower", img: [2000, 1537], alt: "Render of a curved residential tower with planted terraces" },
+  { src: "recent-villas", img: [1808, 1376], alt: "Aerial render of villas set around a lagoon" },
 ];
 
 /** One-line summary of the size of a job */
 export const size = (p: Project) =>
   [p.tonnes && `${p.tonnes.toLocaleString("en-GB")} tonnes`, p.drawings && `${p.drawings} drawings`].filter(Boolean).join(", ");
 
-/** The one real site photo in the client's files, from the Grande project */
+/** A site photo from the Grande project */
 export const raft = { src: "raft-pour", alt: "Workers pouring concrete over a dense mat of foundation reinforcement", size: [2000, 1497] as [number, number] };
