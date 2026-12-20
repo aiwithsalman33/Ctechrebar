@@ -12,7 +12,7 @@ export default function EnquiryForm() {
   const [v, setV] = useState(empty);
   const [need, setNeed] = useState<string[]>([]);
   const [tried, setTried] = useState(false);
-  const [sent, setSent] = useState<"" | "email" | "WhatsApp">("");
+  const [sent, setSent] = useState<"" | "form" | "WhatsApp">("");
   const set = (k: Field) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => setV({ ...v, [k]: e.target.value });
   const missing = (["project", "name", "reply"] as Field[]).filter((k) => !v[k].trim());
 
@@ -29,11 +29,10 @@ export default function EnquiryForm() {
       e.currentTarget.querySelector<HTMLElement>(`[name="${missing[0]}"]`)?.focus();
       return;
     }
-    setSent(wa ? "WhatsApp" : "email");
+    setSent(wa ? "WhatsApp" : "form");
     const sheet = "https://script.google.com/macros/s/AKfycbzY68zDa0-kum2q4mI4RpStP_yn0sQvH2q30JsuNueJsnYuy3MgFvwZZixW4U4dJWmo/exec";
-    fetch(sheet, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ ...v, services: need.join(", "), via: wa ? "WhatsApp" : "Email" }), keepalive: true }).catch(() => {});
+    fetch(sheet, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ ...v, services: need.join(", "), via: wa ? "WhatsApp" : "Website form" }), keepalive: true }).catch(() => {});
     if (wa) window.open(`${contact.whatsapp.href}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-    else window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(`Quote request: ${v.project}`)}&body=${encodeURIComponent(`${text}\n\nPlease attach your structural drawings to this email.\n`)}`;
   };
 
   const err: Partial<Record<Field, string>> = { project: "Enter a project name, even a working title.", name: "Enter your name.", reply: "Enter an email address or phone number so we can reply." };
@@ -87,12 +86,14 @@ export default function EnquiryForm() {
           {field("reply", "Email or phone", { required: true, autoComplete: "email" })}
         </fieldset>
         <div className="enquiry-go">
-          <button className="btn" value="mail">Write the email</button>
+          <button className="btn" value="submit">Submit</button>
           <button className="btn btn-line" value="wa">Send on WhatsApp</button>
           <p className="fine" role="status">
             {sent
-              ? `Your ${sent === "email" ? "email app" : "WhatsApp"} should now be open with these details filled in. Attach your drawings there and press send. If nothing opened, write to ${contact.email}.`
-              : "This opens your own email app or WhatsApp with the details filled in. Attach your drawings there. We also keep a copy of these details so we can follow up."}
+              ? sent === "form"
+                ? `Thank you. We have your details and will reply soon. Please email your structural drawings to ${contact.email}.`
+                : `WhatsApp should now be open with these details filled in. Attach your drawings there and press send. If nothing opened, write to ${contact.email}.`
+              : "Submit sends your details straight to us. Or send them on WhatsApp and attach your drawings there."}
           </p>
         </div>
       </form>
