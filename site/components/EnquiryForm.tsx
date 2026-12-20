@@ -30,8 +30,8 @@ export default function EnquiryForm() {
       return;
     }
     setSent(wa ? "WhatsApp" : "email");
-    const sheet = process.env.NEXT_PUBLIC_QUOTE_SHEET_URL || "https://script.google.com/macros/s/AKfycbyXnwyP0SALmD2VzssABEqeIat72r-ZSJOoXnZ2xcUaRUwybjgT_S4pTe659Rh-gj8A/exec";
-    if (sheet) fetch(sheet, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ ...v, services: need.join(", "), via: wa ? "WhatsApp" : "Email" }), keepalive: true }).catch(() => {});
+    const sheet = "https://script.google.com/macros/s/AKfycbzY68zDa0-kum2q4mI4RpStP_yn0sQvH2q30JsuNueJsnYuy3MgFvwZZixW4U4dJWmo/exec";
+    fetch(sheet, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ ...v, services: need.join(", "), via: wa ? "WhatsApp" : "Email" }), keepalive: true }).catch(() => {});
     if (wa) window.open(`${contact.whatsapp.href}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
     else window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(`Quote request: ${v.project}`)}&body=${encodeURIComponent(`${text}\n\nPlease attach your structural drawings to this email.\n`)}`;
   };

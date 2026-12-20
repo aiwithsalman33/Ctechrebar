@@ -1,5 +1,5 @@
 // Paste into the sheet: Extensions > Apps Script. Deploy > New deployment > Web app,
-// Execute as: Me, Who has access: Anyone. The /exec URL is set in components/EnquiryForm.tsx (override with NEXT_PUBLIC_QUOTE_SHEET_URL).
+// Execute as: Me, Who has access: Anyone. The /exec URL is set in components/EnquiryForm.tsx.
 const HEADERS = ["Submitted", "Sent via", "Project", "Location", "Type", "Tonnage", "Needed by", "Services", "Name", "Company", "Reply to", "Notes"];
 
 function doPost(e) {
