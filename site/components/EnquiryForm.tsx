@@ -30,6 +30,8 @@ export default function EnquiryForm() {
       return;
     }
     setSent(wa ? "WhatsApp" : "email");
+    const sheet = process.env.NEXT_PUBLIC_QUOTE_SHEET_URL || "https://script.google.com/macros/s/AKfycbyXnwyP0SALmD2VzssABEqeIat72r-ZSJOoXnZ2xcUaRUwybjgT_S4pTe659Rh-gj8A/exec";
+    if (sheet) fetch(sheet, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ ...v, services: need.join(", "), via: wa ? "WhatsApp" : "Email" }), keepalive: true }).catch(() => {});
     if (wa) window.open(`${contact.whatsapp.href}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
     else window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(`Quote request: ${v.project}`)}&body=${encodeURIComponent(`${text}\n\nPlease attach your structural drawings to this email.\n`)}`;
   };
@@ -90,7 +92,7 @@ export default function EnquiryForm() {
           <p className="fine" role="status">
             {sent
               ? `Your ${sent === "email" ? "email app" : "WhatsApp"} should now be open with these details filled in. Attach your drawings there and press send. If nothing opened, write to ${contact.email}.`
-              : "This opens your own email app or WhatsApp with the details filled in. Attach your drawings there. This website does not store anything you type."}
+              : "This opens your own email app or WhatsApp with the details filled in. Attach your drawings there. We also keep a copy of these details so we can follow up."}
           </p>
         </div>
       </form>
