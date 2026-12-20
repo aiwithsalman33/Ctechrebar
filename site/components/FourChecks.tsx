@@ -4,7 +4,8 @@ import { useEffect, useRef, useState } from "react";
 
 const CHECKS = [
   { who: "The software", found: "Two links in the same place", text: "DORME checks its own output first. It looks for duplicate bars, missing marks and dimensions that do not add up." },
-  { who: "The detailer", found: "A lap in the middle of the span", text: "The person who drew the sheet compares it with the structural drawings, bar by bar, and looks again at every lap." },
+  { who: "The detailer", found: "A lap outside the specified span location", text: "The detailer draws the bars from the structural drawings and specifications, then checks them bar by bar. They look for ways to optimise and cut wastage, and confirm that every lap falls at the specified span locations." },
+  // TODO: client sending new text for checks 3 and 4
   { who: "A second engineer", found: "Links too far apart near the support", text: "Someone who did not draw it reads the sheet cold. They check spacing, cover and whether the bars can be fixed on site." },
   { who: "The team leader", found: "Four bars drawn, three scheduled", text: "The drawing and the schedule are checked against each other, then released together under one revision." },
 ];

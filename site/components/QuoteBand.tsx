@@ -4,7 +4,7 @@ import { contact } from "@/lib/content";
 export default function QuoteBand() {
   return (
     <section className="contact" data-head="rust" aria-labelledby="quote-h">
-      <h2 id="quote-h">Ready for a quote?</h2>
+      <h2 id="quote-h">Need a quote?</h2>
       <div className="contact-body">
         <p>Tell us the project, the approximate tonnage and when the steel is due on site. We will price it from your structural drawings.</p>
         <div className="contact-actions">

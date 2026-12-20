@@ -48,14 +48,14 @@ export default function Home() {
         <Photo {...raft} sizes="(max-width: 800px) 100vw, 58vw" mode="lens" />
         <div className="split-text">
           <h2>Someone has to fix every bar we draw.</h2>
-          <p>That is who we draw for. Before a sheet leaves our office it passes a software check and three people, because an error costs minutes on a screen and days on site.</p>
+          <p>That is who we draw for. Every sheet passes DORME’s own software check and then three levels of checking by our engineers, so errors are caught in our office and not on your site.</p>
           <p><Link className="link" href="/how-we-work">See how we check</Link></p>
         </div>
       </section>
       <section className="sec sec-haze tease" data-head="city">
         <h2>We wrote our own software for this.</h2>
         <div>
-          <p>It is called DORME. Our research team has developed it over the years to make detailing faster and more accurate, and to check every sheet before a person does.</p>
+          <p>It is called DORME. Our R&amp;D department has developed it over the years to make detailing faster and more accurate, and to check every sheet before a person does.</p>
           <p><Link className="btn btn-ink" href="/dorme">Try the DORME demo</Link></p>
         </div>
       </section>

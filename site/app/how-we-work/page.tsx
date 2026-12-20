@@ -15,7 +15,7 @@ const STEPS: [string, string][] = [
   ["You send the drawings", "Structural drawings, general notes and your programme. If something is missing, we ask for it at the start."],
   ["We read them and list the questions", "Where two drawings disagree, or a detail cannot be built, you get a clear question to pass to the engineer."],
   ["We detail in the order you build", "Foundations first, then floor by floor or pour by pour, so the sheets you need next are the ones we finish next."],
-  ["Every sheet is checked four times", "Once by software and three times by people, with its schedule beside it."],
+  ["Every sheet is checked four times", "First by DORME’s own software check, then at three levels by people, with the schedule beside the sheet."],
   ["You submit and we respond", "When the consultant’s comments come back, we close them out and issue the next revision."],
   ["Site builds and we stay close", "Pours move and openings shift. We update the drawings and tell you which bars changed."],
 ];
@@ -32,8 +32,8 @@ export default function How() {
       </section>
       <section className="sec" data-head="city">
         <div className="head">
-          <h2>Four checks, four kinds of mistake.</h2>
-          <p>We planted one error for each check to find. Scroll to watch them being caught.</p>
+          <h2>Four checks, four stages of fixing mistakes, four steps toward perfection.</h2>
+          <p>Each check catches a different kind of mistake. Scroll to watch each stage find one and fix it.</p>
         </div>
         <FourChecks />
       </section>

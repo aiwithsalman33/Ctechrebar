@@ -37,8 +37,8 @@ export default function Company() {
       <section className="sec founder" data-head="city">
         <h2>Started by an engineer who knew the site.</h2>
         <div>
-          <p>Ajith Kumar worked in the UAE for several years as a structural engineer and project manager before starting the company. That is where the idea came from: detail reinforcement with the needs of the project in mind, not only the drawing.</p>
-          <p>CTech is built around that experience. Our teams in India and the UAE are organised to deliver drawings when the programme needs them, and every team leader has more than 15 years of detailing experience.</p>
+          <p>Ajith Kumar, founder and head of CTech India and Middle East, worked in the UAE for several years as a structural engineer and project manager before starting this detailing firm. He understands what a project needs, and applies that to rebar detailing and the delivery of shop drawings.</p>
+          <p>With senior, capable detailing engineers he built an internal system that delivers quality shop drawings and BBS on time. Every team leader has more than 15 years of detailing experience.</p>
           <p><strong>Ajith Kumar</strong><br />Founder and head of CTech, India and Middle East</p>
         </div>
       </section>
@@ -64,11 +64,11 @@ export default function Company() {
         </ol>
       </section>
       <section className="sec" data-head="city">
-        <h2>What you can expect from us.</h2>
+        <h2>More than another subcontractor.</h2>
         <div className="expect">
-          <div><h3>We take your side of the problem</h3><p>Contractors pay for wasted steel and lost days. We look for both while we draw, and tell you what we find.</p></div>
-          <div><h3>We flex with your programme</h3><p>Teams grow and shrink with the site. You should not have to rebuild your programme around your detailer.</p></div>
-          <div><h3>We speak up early</h3><p>If the approved drawings disagree, or a detail will waste steel, you hear it from us before the bars are cut.</p></div>
+          <div><h3>Less steel wasted</h3><p>We prepare shop drawings and bar bending schedules to cut reinforcement waste as far as reasonably practicable, while strictly following the approved structural drawings, specifications, codes and the Engineer’s requirements. That means avoiding unnecessary laps, excessive cutting lengths and duplicated reinforcement.</p></div>
+          <div><h3>We flex with your programme</h3><p>Programmes change, and we understand that. We resize our teams to fit, and we do normal modifications free of cost wherever we can.</p></div>
+          <div><h3>We speak up early</h3><p>We tell you promptly about discrepancies in the approved structural drawings, and about specified laps or details likely to cause abnormal wastage. Where practicable, we propose alternative detailing for you to review and submit to the Engineer or Designer for approval.</p></div>
         </div>
       </section>
       <section className="sec sec-haze" data-head="city">

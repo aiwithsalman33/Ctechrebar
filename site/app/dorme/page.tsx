@@ -15,7 +15,7 @@ export default function Dorme() {
     <Page>
       <section className="sec first sec-film" data-head="steel">
         <h1>Change one number. Every bar follows.</h1>
-        <p className="lede">DORME is our own rebar detailing software. Our research team has built and improved it over the years, on real projects.</p>
+        <p className="lede">DORME is our own rebar detailing software, developed over the years by our R&amp;D department to increase efficiency and accuracy across many projects. It helps make us one of the most advanced rebar detailing companies, delivering quality drawings and BBS at a competitive rate.</p>
       </section>
       <section className="sec sec-film sec-join" data-head="steel" aria-labelledby="demo-h">
         <div className="head">
