@@ -11,6 +11,8 @@ Items marked **[CONFIRM]** need a yes from the client before they go live.
 
 **Client changes, 19 Dec 2026 (done):** "Send drawings" is now "Get a quote" everywhere. Headline figures are 20+ years in service, 200,000+ sheets detailed, 2 million+ tonnes of BBS produced. The projects page has no photo/tonnage switch, and shows "Recent projects" (towers and villas), then "Looking back over the past 20 years" with years on every project.
 
+**Client's "4 checking levels" notes, 22 Dec 2026 (done):** the four-checks drawing on How we work is now the client's continuous beam (RC column, existing structure at the end); the bar-count table is gone and the ticks stay. 1 software: doubled link highlighted. 2 detailer: laps move to the right zones and an 11.5 m bar becomes 12 m. 3 is renamed "The checking engineer", same text, no example, with the highlight stepping lap to lap. 4 team leader: new text about interfaces with neighbouring pours, the existing structure and client requirements, no example, drawing washed yellow with an APPROVED stamp.
+
 **Client's updated project list, 19 Dec 2026 (done):** Dubai International Airport added with its photo and page (2008). Years added: Al Wakrah 2014–2016, Doha Metro 2014–2016, The Dubai Mall 2006. Jumeirah Gate Towers and West Kowloon are missing from the updated list but confirmed to stay on the site. Still to ask: the years CTech worked on West Kowloon; until then it shows the public opening year (2018).
 
 ---

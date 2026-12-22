@@ -33,7 +33,7 @@ export default function How() {
       <section className="sec" data-head="city">
         <div className="head">
           <h2>Four checks, four stages of fixing mistakes, four steps toward perfection.</h2>
-          <p>Each check catches a different kind of mistake. Scroll to watch each stage find one and fix it.</p>
+          <p>Each check looks for a different kind of mistake. Scroll to follow one beam through all four.</p>
         </div>
         <FourChecks />
       </section>
