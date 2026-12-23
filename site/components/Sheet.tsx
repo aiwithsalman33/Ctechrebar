@@ -35,7 +35,7 @@ export default function Sheet() {
           <p className="callout">{r.count} T{r.size}-{r.mark}{r.mark === "03" ? `-${sampleBeam.spacing}` : ""}</p>
           <p>{WHY[on]}</p>
         </div>
-        <p className="fine">Sample beam B1, for illustration only.</p>
+        <p className="fine">Beam B1, for illustration only.</p>
       </div>
     </div>
   );

@@ -31,6 +31,7 @@ export default function Footer() {
         <div>
           <h2><Link href="/company">Company</Link></h2>
           <ul>
+            <li><Link href="/drawings">Our drawings</Link></li>
             <li><Link href="/how-we-work">How we work</Link></li>
             <li><Link href="/dorme">DORME software</Link></li>
             <li><Link href="/get-a-quote">Get a quote</Link></li>

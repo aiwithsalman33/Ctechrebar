@@ -8,6 +8,7 @@ import { contact } from "@/lib/content";
 
 const LINKS = [
   ["/projects", "Projects"],
+  ["/drawings", "Drawings"],
   ["/services", "Services"],
   ["/dorme", "DORME"],
   ["/how-we-work", "How we work"],

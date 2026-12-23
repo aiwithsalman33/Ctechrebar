@@ -80,7 +80,7 @@ export default function JointViewer() {
       {failed && <p className="fine">Your browser could not start the 3D view.</p>}
       <div className="joint-bar">
         <button type="button" className="btn btn-light" aria-pressed={solid} onClick={() => setSolid(!solid)}>{solid ? "Take the concrete away" : "Add the concrete"}</button>
-        <p className="fine">Drag to turn it. Sample joint, for illustration.</p>
+        <p className="fine">Drag to turn it. Joint shown for illustration.</p>
       </div>
     </div>
   );

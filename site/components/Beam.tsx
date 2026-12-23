@@ -24,7 +24,7 @@ export function Elevation({ s, on, hover }: { s: BeamSpec; on?: string | null; h
     </g>
   );
   return (
-    <svg className="beam" viewBox={`0 0 ${W} ${y0 + h + 92}`} role="img" aria-label={`Side view of a sample beam, ${s.length} mm long and ${s.depth} mm deep, with numbered bars`}>
+    <svg className="beam" viewBox={`0 0 ${W} ${y0 + h + 92}`} role="img" aria-label={`Side view of beam B1, ${s.length} mm long and ${s.depth} mm deep, with numbered bars`}>
       <path className="conc" d={`M${x(0) - 14} ${y0 - 26}H${x(0) + 34}V${y0}H${x(s.length) - 34}V${y0 - 26}H${x(s.length) + 14}V${y0 + h + 26}H${x(s.length) - 34}V${y0 + h}H${x(0) + 34}V${y0 + h + 26}H${x(0) - 14}Z`} />
       <g {...bar("03")} strokeWidth={s.link / 6}>
         {links.map((l, i) => <path key={i} d={`M${l} ${top}V${bot}`} />)}

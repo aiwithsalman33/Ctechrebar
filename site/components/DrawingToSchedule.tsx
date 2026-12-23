@@ -62,7 +62,7 @@ export default function DrawingToSchedule() {
   return (
     <div ref={ref} className="d2s">
       <Elevation s={sampleBeam} on={on} hover={setOn} />
-      <Schedule rows={rows} on={on} hover={setOn} caption="Sample beam B1. Sizes and cutting lengths in millimetres. For illustration only." />
+      <Schedule rows={rows} on={on} hover={setOn} caption="Beam B1. Sizes and cutting lengths in millimetres. For illustration only." />
     </div>
   );
 }
